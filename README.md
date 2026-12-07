@@ -1,32 +1,48 @@
-# React + TypeScript + Vite
+# MITRA LMS
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Learning, project management and member growth platform.**
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+MITRA LMS is designed for Machine Intelligence Technology Research and Advancement, sharing the MITRA Firebase identity and team infrastructure with ClubAttendance.
 
-## React Compiler
+## Product Scope
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The V1 requirements describe courses, lessons, assignments, quizzes, team objectives, tasks, projects, submissions, rubric-based evaluations and member growth dashboards. These are product requirements, not a certification that every feature is implemented.
 
-## Expanding the Oxlint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+| Layer | Technology |
+| --- | --- |
+| Frontend | React, TypeScript, Vite |
+| Styling | Tailwind CSS |
+| Backend services | Firebase |
+| Validation | Zod, React Hook Form |
+| Charts | Recharts |
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Getting Started
+
+```bash
+git clone https://github.com/i-am-abhinash/mitra-lms.git
+cd mitra-lms
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Configure the authorized MITRA Firebase project before using authenticated features. Do not commit credentials or private configuration.
+
+## Development Commands
+
+- `npm run build` — production build
+- `npm run lint` — lint checks
+- `npm run preview` — preview the build
+
+## Documentation
+
+- [Product requirements](MITRA_LMS_V1_PRD.md)
+- [Software requirements](MITRA_LMS_V1_SRS.md)
+- [Phase plan](MITRA_LMS_V1_Phase_Plan.md)
+
+## Status
+
+V1 development. AI judging and automated scoring are outside the V1 scope.
