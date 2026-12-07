@@ -1,5 +1,13 @@
 # MITRA LMS
 
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="MITRA LMS — Learning, projects &amp; member growth" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#product-scope">Product Scope</a> &nbsp;·&nbsp; <a href="#technology-stack">Technology Stack</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a>
+</p>
+
 **Learning, project management and member growth platform.**
 
 ## Overview
